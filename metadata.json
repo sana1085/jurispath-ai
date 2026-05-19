@@ -1,0 +1,6 @@
+{
+  "name": "JurisPath AI",
+  "description": "Expert Legal Navigation and Procedural Guidance specialized for the Pakistani legal system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
